@@ -1,0 +1,10 @@
+list,listed_file,listed_sha256,finding,public_copy_repository,public_copy_path,in_private_archive
+bundle/MANIFEST.json,cain/ksr8/__init__.py,e2210f861d4631e385b2aecb6015072812768be4dbb0a7344d501887414af62f,no public copy,,,no
+bundle/MANIFEST.json,cain/ksr8/discovery_roles.py,045132431792aea13a1df82695584feed3674fd7b6552f841ae1cfae4a7edc9c,no public copy,,,no
+bundle/MANIFEST.json,cain/ksr8/domains.py,5e4d67d27a4c3ce5e85cf986b41adc73dc0ea5342d2c1c358121c6f1b434a3de,no public copy,,,no
+bundle/MANIFEST.json,cain/ksr8/forensic_audit.py,18ed575082581f8912a21efbc3a07770fbca85aec55b127fcf57b6b32d5b706f,no public copy,,,no
+bundle/MANIFEST.json,cain/ksr8/ksr8b_evolved_trinity.py,a68f7c09086ffad7cc1ccb2edbce2ef5c413972b8c8145849780f5f75bd7004e,no public copy,,,no
+bundle/MANIFEST.json,cain/ksr8/live_trinity_campaign.py,bf67f5ace7ee950982a4ef8ada4512671bf33baeb38a904ddaa29d6489f98ce4,no public copy,,,no
+bundle/MANIFEST.json,cain/ksr8/meta_evolution.py,a3acfe7c6fef673e69decbd830df094ff5cdd30aeaad3ae1e062c0c0781c496b,no public copy,,,no
+bundle/MANIFEST.json,cain/ksr8/run_campaign.py,f43154bdcc7844696d8395e461dbabec7275a0bbb6576aacf150ddeb0fc835f6,no public copy,,,no
+bundle/MANIFEST.json,cain/ksr8/trinity_gates.py,e7af1cde36495d376923ef0cfeab2a00f3092dcf711be5b07af9e7fab4e383f1,no public copy,,,no
